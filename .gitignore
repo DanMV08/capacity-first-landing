@@ -1,0 +1,12 @@
+# Dependencias y artefactos
+node_modules/
+dist/
+*.zip
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Despliegues
+.vercel/
+.netlify/
